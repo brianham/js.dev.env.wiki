@@ -35,3 +35,13 @@
 ### Development Webserver
 * Options: http-server, live-server, Express, budo, webpack, Browsersync, Koa, hapi (walmart labs)
 * Selected: Express (powerful, configurable, most popular)
+
+### Automation
+* Options: Grunt, Gulp, npm Scripts
+* Selected: npm Scripts - use tools directly (no plugin), better docs, simple
+* Notes:
+    * Support pre and post hooks (prestart, start, poststart)
+    * npm start = npm run start
+    * Don’t need to install tools globally to run if using npm scripts (all items in node modules .bin added to PATH)
+    * Package: npm-run-all : cross platform concurrency
+    * Automate security check in parallel with web server on start
