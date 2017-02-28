@@ -31,3 +31,7 @@
     * Will run on npm start
     * npm install -g nsp
     * nsp check
+
+### Development Webserver
+* Options: http-server, live-server, Express, budo, webpack, Browsersync, Koa, hapi (walmart labs)
+* Selected: Express (powerful, configurable, most popular)
