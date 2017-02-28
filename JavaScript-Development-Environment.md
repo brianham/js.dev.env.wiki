@@ -10,7 +10,7 @@
 * Selected: VSCode (free, lightweight, built in terminal, good Git support, good Node support, rich plugin ecosystem)
 * Installation: https://code.visualstudio.com/
 
-Automated Consistency
+### Automated Consistency
 * EditorConfig Plugin
 * Major IDEs supported
 * How does editor handle common settings (tabs v spaces, indenting, line feed, etc)?
