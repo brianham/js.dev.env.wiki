@@ -100,3 +100,23 @@
     * one place to check
     * universal configuration
     * part of continuous integration
+
+### Testing
+* Focus: automated unit testing (does not cover integration or UI testing)
+* Decisions
+    1. framework: Mocha
+    2. Assertion Library: Chai
+    3. Helper libraries: JSDOM
+    4. where to run tests: Node
+    5. where to place tests: alongside
+    6. when to run tests: upon save
+* Framework options: Mocha, Jasmine, Tape, QUnit, AVA, Jest
+* Helper library: JSDOM, Cheerio
+* Where to run tests?:
+    * Browser: Karma, Testem
+    * Headless Browser: PhantomJS
+    * In-memory DOM: JSDOM - selected
+
+Continuous Integration
+* Options: Travis, Appveyor, Jenkins, CircleCI, Semaphore, SnapCI
+* Selected: Appveyor (Windows)
