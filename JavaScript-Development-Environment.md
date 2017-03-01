@@ -72,3 +72,31 @@
     * multiple target: 'web' (other target, Electron)
     * Note: webpack won't actually generate any physical files for dev build, but will serve build from memory
     * loaders - teach webpack how to handle different file types
+
+### Sourcemaps
+* How do I debug transpiled and bundled code? A: Generate Sourcemaps
+* Maps code back to original source
+* Generate automatically as part of build process
+* Only downloaded if you open developer tools
+* webpack.config.dev.js - devtool: 'inline-source-map'
+
+### Linting
+* Objective: enforce consistency and avoid mistakes, rapid feedback
+* Options: JSLint, JSHint, ESLint
+* Selected: ESLint
+* Configuring ESLint core decisions:
+    1. config format?
+    2. which build-in rules?
+    3. warnings or errors?
+    4. which plugins?
+    5. use preset instead?
+* config via package.json or eslintConfig
+* Package: eslint-watch
+    * wrapper around eslint that adds file watching capability
+* not tied to webpack
+* easily lint all files, even if not being bundled, build scripts, etc
+* ESLint Recommended  (recommended preset rules)
+* Why Lint via automated build process (vs simple editor integration)?
+    * one place to check
+    * universal configuration
+    * part of continuous integration
