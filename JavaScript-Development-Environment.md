@@ -45,3 +45,30 @@
     * Don’t need to install tools globally to run if using npm scripts (all items in node modules .bin added to PATH)
     * Package: npm-run-all : cross platform concurrency
     * Automate security check in parallel with web server on start
+
+### Transpilers
+* Options: Babel, TypeScript, Elm
+* Selected: Babel (standardized JS, ES6 imports are statically analyzable - good intellisense)
+* Details:
+    * 2 methods of configuration: .babelrc, package.json
+    * Question: transpile build scripts or use ES5? - transpiling build scripts
+    * Usage: babel-node start
+
+### Modules
+* Module format options: Immediately-Invoked Function Expression(IIFE), Asynchronous Module Definition (AMD), CommonJS (CJS), Universal Module Definition (UMD), ES6 Modules
+* Selected Module format: ES6 Modules (ES 2015 modules) - standardized, statically analyzable, improved autocomplete, intelligent refactoring, fails fast, dead code elimination, easy to read (named imports, defaults exports)
+
+### Bundling
+* Notes:
+    * Take all js files and intelligently package them for target environment
+    * npm uses commonJS pattern (great for Node, but browsers don't understand, need to bundle)
+    * Improve Node performance (compile require calls)
+* Options: Require.js (AMD pattern), Browserfy (CommonJS), Webpack, Ropllup, JSPM
+* Selected: Webpack - more than just JS, includes CSS, images, fonts, html
+* Webpack details
+    * Webpack will bundle all assets into single file that will run in target environment
+    * webpack.config.dev.js - configuration file (supports ES6 js)
+    * entry: can define multiple entry points
+    * multiple target: 'web' (other target, Electron)
+    * Note: webpack won't actually generate any physical files for dev build, but will serve build from memory
+    * loaders - teach webpack how to handle different file types
