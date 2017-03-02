@@ -117,6 +117,6 @@
     * Headless Browser: PhantomJS
     * In-memory DOM: JSDOM - selected
 
-Continuous Integration
+### Continuous Integration
 * Options: Travis, Appveyor, Jenkins, CircleCI, Semaphore, SnapCI
 * Selected: Appveyor (Windows)
